@@ -1,0 +1,4 @@
+tunnel: 4f6501b1-743a-41a8-b096-c6276c87747f
+credentials-file: /home/andrey-karasev/.cloudflared/4f6501b1-743a-41a8-b096-c6276c87747f.json
+ingress:
+  - service: http://localhost:3201

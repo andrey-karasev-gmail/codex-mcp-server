@@ -1,0 +1,1 @@
+{"dependencies":{"@modelcontextprotocol/sdk":"^1.18.0","zod":"^3.24.1"},"description":"Minimal MCP server that runs prompts through the Codex CLI (ChatGPT Plus login, no API key). Localhost bind, bearer token, full audit log. On-demand only.","name":"codex-mcp-server","private":true,"scripts":{"start":"node server.js"},"type":"module","version":"0.1.0"}
